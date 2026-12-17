@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Pulse Stampede",
+    "slug": "pulse-stampede",
+    "genre": "runner",
+    "seed": 984590297,
+    "os_target": "all",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_rocks",
+        "name": "Falling Rocks",
+        "desc": "Rocks that rain down faster over time"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "free_slide",
+        "name": "Free Slide",
+        "desc": "Slide sideways with momentum"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "crossing_goal",
+        "name": "Crossing Goal",
+        "desc": "Cross to the top again and again",
+        "extra": {
+          "controls": "Arrow keys or W A S D to move. Hold a key to keep moving.",
+          "intro": "Cross the field to the top, again and again. Every crossing is busier."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "blueprint",
+        "name": "Blueprint",
+        "desc": "Thin technical line drawing",
+        "extra": {
+          "font": "\"Avenir Next\", Futura, \"Segoe UI\", sans-serif",
+          "frame": "dashed",
+          "radius": "4px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cyber_mint",
+        "name": "Cyber Mint",
+        "desc": "Mint green on deep green, soft triangle-wave sound",
+        "extra": {
+          "accent": "#00FFAA",
+          "bg": "#081C15",
+          "danger": "#FF4D6D",
+          "root": "130.81",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "124",
+          "text": "#D8FFF1",
+          "wave": "Triangle"
+        }
+      }
+    },
+    "params": {
+      "hazards": 4,
+      "height": 17,
+      "hue_shift": -2,
+      "lanes": 4,
+      "targets": 4,
+      "tick_ms": 134,
+      "tone_shift": -2,
+      "turn_limit": 447,
+      "width": 17
+    },
+    "description": "Pulse Stampede is a dodging game with Free Slide movement, Falling Rocks as hazards and Crossing Goal rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "94907bf56a6e826c307eb51cbb24d9ae5f809b84fddbb489b19b2831bf4fe38c",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "pulse_stampede/__init__.py",
+    "pulse_stampede/__main__.py",
+    "pulse_stampede/base.py",
+    "pulse_stampede/game.py",
+    "pulse_stampede/audio.py",
+    "pulse_stampede/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
